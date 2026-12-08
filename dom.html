@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UyTop | Ko'p qavatli uylar</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/style2.css">
+    <link rel="stylesheet" href="./css/style3.css">
+    <link rel="stylesheet" href="./css/style4.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+</head>
+
+<body>
+    <div class="conn">
+        <div class="boshliq"></div>
+        <header>
+            <img src="./img/UyTop.png" alt="" width="175" height="100">
+            <button class="menu-toggle" type="button" aria-label="Menyuni ochish" aria-expanded="false" aria-controls="uytop-nav"><i class="bx bx-menu"></i></button>
+            <nav id="uytop-nav">
+                <ul>
+                    <li><a href="./index.html">Bosh Sahifa</a></li>
+                    <li><a class="bosh" href="./dom.html">Ko'p Qavatli Uylar</a></li>
+                    <li><a href="./uchazka.html">Hovlili Uylar</a></li>
+                    <li><a href="./aksiya.html">Aksiyali Uylar</a></li>
+                    <li><a href="./aloqa.html">Aloqa</a></li>
+                    <li><a href="./kalit.html"><img src="./img/key.png" alt=""></a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <div class="big">
+                <div class="swiper mySwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img src="./img/banner1.png" alt="Banner 1">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="./img/banner3.png" alt="Banner 3">
+                        </div>
+                    </div>
+
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+
+            <div class="con">
+                <div class="section-header">
+                    <div>
+                        <h2 id="page-title">Barcha Uylar</h2>
+                        <p id="page-count">Yuklanmoqda...</p>
+                    </div>
+
+                    <div class="controls-bar">
+                        <input type="text" id="search-input" placeholder="Hudud yoki nom bo'yicha qidirish...">
+
+                        <select id="rooms-filter">
+                            <option value="all">Barcha xonalar</option>
+                            <option value="1">1 xonali</option>
+                            <option value="2">2 xonali</option>
+                            <option value="3">3 xonali</option>
+                            <option value="4">4 xonali</option>
+                            <option value="5+">5+ xonali</option>
+                        </select>
+
+                        <select id="sort-select">
+                            <option value="default">Saralash: Standart</option>
+                            <option value="price-asc">Narx: Arzondan qimmatga</option>
+                            <option value="price-desc">Narx: Qimmatdan arzonga</option>
+                            <option value="area-desc">Maydon: Kattadan kichikka</option>
+                            <option value="discount-desc">Chegirma: Eng katta aksiya</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div id="houses-grid" class="houses-grid"></div>
+            </div>
+
+        </main>
+    <footer class="site-footer">
+        <div class="footer-top">
+            <a class="footer-logo" href="./index.html"><img src="./img/UyTop.png" alt="UyTop"></a>
+            <ul class="footer-links">
+                <li><a href="./index.html">Bosh Sahifa</a></li>
+                <li><a href="./dom.html">Ko'p Qavatli Uylar</a></li>
+                <li><a href="./uchazka.html">Hovlili Uylar</a></li>
+                <li><a href="./aksiya.html">Aksiyali Uylar</a></li>
+                <li><a href="./aloqa.html">Aloqa</a></li>
+            </ul>
+        </div>
+        <div class="footer-bottom">
+            <span>© UyTop — <span class="copyright-text">Barcha huquqlar himoyalangan.</span></span>
+            <span>UYTOP</span>
+        </div>
+    </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="./js/til.js"></script>
+    <script src="./js/script.js"></script>
+    <script src="./js/script2.js"></script>
+<script src="./js/mobile-menu.js"></script>
+</body>
+
+</html>

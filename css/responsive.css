@@ -1,0 +1,82 @@
+
+/* Mobil moslashuv va hamburger menyu */
+.menu-toggle {
+    display: none;
+    border: 0;
+    background: #eff6ff;
+    color: #123b82;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+.menu-toggle i { font-size: 29px; }
+@media (max-width: 900px) {
+    .conn { width: min(100% - 28px, 1120px); padding-top: 10px; }
+    header {
+        min-height: 72px;
+        padding: 8px 18px;
+        border-radius: 22px;
+        gap: 12px;
+        top: 8px;
+        position: sticky;
+    }
+    header > img { width: 118px; height: 60px; }
+    .menu-toggle { display: inline-flex; margin-left: auto; }
+    header nav {
+        display: none;
+        position: absolute;
+        top: calc(100% + 8px);
+        left: 0;
+        right: 0;
+        padding: 12px;
+        background: #fff;
+        border: 1px solid #e5eaf2;
+        border-radius: 18px;
+        box-shadow: 0 14px 35px rgba(15, 23, 42, .16);
+        z-index: 1001;
+    }
+    header nav.is-open { display: block; }
+    header nav ul { display: flex; flex-direction: column; align-items: stretch; gap: 0; }
+    header nav ul li { width: 100%; }
+    header nav ul li a {
+        display: flex;
+        align-items: center;
+        min-height: 46px;
+        padding: 10px 14px;
+        border-radius: 10px;
+        white-space: normal;
+        font-size: 16px;
+    }
+    header nav ul li a::after { display: none; }
+    header nav ul li a:hover, header nav ul li a.bosh { background: #eff6ff; }
+    header nav ul li a img { width: 48px; height: 38px; object-fit: contain; }
+    .swiper { height: clamp(210px, 52vw, 360px); }
+    .big, main, .con { max-width: 100%; }
+    .con { margin: 22px auto; }
+    .section-header { flex-wrap: wrap; align-items: flex-start; }
+    .controls-bar { width: 100%; flex-wrap: wrap; }
+    .controls-bar input, .controls-bar select { max-width: 100%; }
+    .houses-grid, #houses-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+    .contact-page { padding-left: 0; padding-right: 0; }
+    .footer-top { flex-wrap: wrap; }
+}
+@media (max-width: 560px) {
+    .conn { width: calc(100% - 20px); padding-top: 8px; }
+    header { padding: 7px 12px; min-height: 64px; border-radius: 18px; }
+    header > img { width: 100px; height: 52px; }
+    .menu-toggle { width: 40px; height: 40px; }
+    .swiper { height: 220px; border-radius: 14px; }
+    .houses-grid, #houses-grid { grid-template-columns: minmax(0, 1fr) !important; }
+    .section-header h2 { font-size: 22px; }
+    .controls-bar { gap: 10px; }
+    .controls-bar input, .controls-bar select { width: 100%; }
+    .house-card, .uy-card { width: 100%; max-width: 100%; }
+    .contact-hero { padding: 24px 18px; }
+    .contact-hero h1 { font-size: clamp(28px, 8vw, 38px); }
+    .contact-grid, .contact-content, .house-detail, .purchase-layout { grid-template-columns: minmax(0, 1fr) !important; }
+    footer, .site-footer { padding-left: 14px; padding-right: 14px; }
+}
